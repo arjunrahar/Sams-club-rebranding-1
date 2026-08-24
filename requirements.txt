@@ -1,0 +1,4 @@
+# Runtime dependency for building the crosswalk report.
+# Pillow backs the pictogram palette classifier that the report modules import.
+# (The Export-to-Excel button is pure browser-side JS — no Python xlsx lib needed.)
+pillow>=11.0.0

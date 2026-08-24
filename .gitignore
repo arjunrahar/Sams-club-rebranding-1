@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Generated reports (re-producible from data/ via `make report`)
+reports/*.html
+!reports/.gitkeep
+
+# Proprietary brand fonts — never commit the .otf binaries (drop them in locally
+# for on-brand type; the report degrades gracefully without them).
+fonts/*.otf
+fonts/*.ttf
+
+# Safety: never commit captured login sessions (contain auth cookies). The
+# crosswalk doesn't use these, but guard anyway in case someone adds the sweep.
+**/storage_state.json
+
+# Tooling / OS
+.pytest_cache/
+.ruff_cache/
+.coverage
+.DS_Store
+.idea/
+.vscode/
+*.swp
